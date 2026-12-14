@@ -345,7 +345,7 @@
 
 /* spawn-merch-bot fly-library-traffic PREVIEW 2026-09-15 */
 .sh-library { margin: 28px auto 8px; }
-.sh-library__card {
+.sh-home .sh-library__card {
   display: grid;
   gap: 0;
   overflow: hidden;
