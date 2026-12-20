@@ -214,6 +214,7 @@
 .sh-footer__bottom > div { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .sh-footer__bottom a { min-height: 44px; display: inline-flex; align-items: center; }
 @media (max-width: 749px) {
+  .sh-hero > .sh-hero__image { object-position: 42% center; }
   .sh-story:not(:first-child) > a { display: grid; grid-template-columns: 100px minmax(0, 1fr); column-gap: 18px; align-content: start; }
   .sh-story:not(:first-child) .sh-story__image { grid-row: 1 / 4; aspect-ratio: 1; }
   .sh-story:not(:first-child) .sh-story__date { margin: 0 0 8px; }
